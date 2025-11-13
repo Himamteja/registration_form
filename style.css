@@ -1,0 +1,243 @@
+/* RESET */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  width: 100%;
+  font-family: sans-serif;
+  padding-bottom: 50px;
+}
+
+/* ===========================
+   🔵 MAIN TITLE
+   =========================== */
+h1 {
+  color: white;
+  font-size: 30px;
+  font-weight: 700;
+  border: 3px solid blue;
+  background: linear-gradient(
+    90deg,
+    rgba(9, 9, 121, 1) 0%,
+    rgba(5, 213, 255, 1) 100%
+  );
+  border-radius: 30px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 500px;
+  padding: 12px;
+  text-align: center;
+  box-shadow: 5px 5px 10px blue;
+}
+
+/* ===========================
+   🔵 FIELDSET BOXES
+   =========================== */
+fieldset {
+  border: 3px solid blue;
+  border-radius: 25px;
+  width: 90%;
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 18px;
+  background: linear-gradient(
+    90deg,
+    rgba(9, 9, 121, 1) 0%,
+    rgba(5, 213, 255, 1) 100%
+  );
+  box-shadow: 2px 2px 6px blue, -2px -2px 6px blue;
+}
+
+/* LEGEND */
+legend {
+  color: white;
+  border: 3px solid blue;
+  border-radius: 25px;
+  background: linear-gradient(
+    90deg,
+    rgba(9, 9, 121, 1) 0%,
+    rgba(5, 213, 255, 1) 100%
+  );
+  padding: 10px 20px;
+  font-size: 20px;
+  font-weight: 700;
+  box-shadow: 2px 2px 6px blue, -2px -2px 6px blue;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+}
+
+td {
+  padding: 10px 5px;
+  vertical-align: top;
+}
+
+/* LABELS */
+label {
+  color: yellow;
+  padding: 5px;
+  margin: 5px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* ===========================
+   🔵 INPUT & FORM FIELDS
+   =========================== */
+input,
+select,
+textarea {
+  border: 3px solid blue;
+  border-radius: 15px;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px;
+  margin: 3px 0;
+  width: 95%;
+}
+
+/* REQUIRED INPUT BG COLOR */
+input[required] {
+  background-color: lightcyan;
+}
+
+/* READ ONLY */
+input[readonly] {
+  background-color: lightgrey;
+  border: 4px solid rgb(240, 50, 50);
+  font-size: 20px;
+  font-weight: 700;
+  padding: 8px;
+  width: 180px;
+}
+
+/* FILE INPUT */
+.file {
+  border: 3.5px solid blueviolet;
+  border-radius: 20px;
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  width: 240px;
+}
+
+/* RADIO BUTTON */
+input[type="radio"] {
+  width: auto;
+  cursor: pointer;
+}
+
+/* SELECT FIELD */
+select {
+  background-color: lightblue;
+  font-size: 18px;
+  padding: 8px;
+}
+
+/* TEXTAREA */
+textarea {
+  background-color: lightblue;
+  font-size: 18px;
+  font-family: monospace;
+  resize: none;
+}
+
+/* ===========================
+   🔵 HINT TEXT
+   =========================== */
+p {
+  display: none;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: monospace;
+  margin-top: 5px;
+  padding-left: 10px;
+}
+
+input:focus ~ p {
+  display: block;
+}
+
+/* ===========================
+   🔵 VALIDATION ICONS
+   =========================== */
+img {
+  width: 20px;
+  height: 20px;
+  display: none;
+}
+
+input[type="email"]:focus:valid ~ img.valid {
+  display: inline;
+}
+
+input[type="email"]:focus:invalid ~ img.invalid {
+  display: inline;
+}
+
+/* ===========================
+   🔵 BUTTONS
+   =========================== */
+input[type="reset"],
+input[type="submit"] {
+  background-color: aqua;
+  color: black;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  margin-top: 10px;
+  width: 140px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+input[type="reset"]:hover {
+  background-color: rgb(0, 200, 200);
+}
+
+input[type="submit"]:hover {
+  background-color: rgb(0, 240, 240);
+}
+
+/* =======================
+   📱 RESPONSIVE
+   ======================= */
+@media (max-width: 768px) {
+  h1 {
+    width: 95%;
+    font-size: 24px;
+  }
+
+  fieldset {
+    width: 95%;
+    padding: 15px;
+  }
+
+  td {
+    display: block;
+    width: 100%;
+  }
+
+  input,
+  select,
+  textarea {
+    width: 100%;
+  }
+
+  input[readonly] {
+    width: 100%;
+  }
+
+  .file {
+    width: 100%;
+  }
+}

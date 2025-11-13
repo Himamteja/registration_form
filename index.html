@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Registration Form</title>
+    <link
+      rel="icon"
+      href="https://tdfoss.vn/uploads/tdfoss.vn/tinh-nang/course_registration.jpg"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>📚 Course Registration Form 👍</h1>
+    <form>
+      <fieldset>
+        <legend>Personal Details</legend>
+
+        <table>
+          <tr>
+            <td>
+              <label for="First Name">First Name*</label>
+            </td>
+
+            <td>
+              <input
+                type="text"
+                id="First Name"
+                name="First Name"
+                placeholder="Eg:Himamteja"
+                required
+              />
+              <p>Enter your name here</p>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <label for="Surname/Initial">Surname/Initial</label>
+            </td>
+
+            <td>
+              <input style="border: 3px dashed blue;"
+                type="text"
+                id="Surname/Initial"
+                name="Surname/Initial"
+                placeholder="Eg:Peyyala"
+                required
+              />
+              <p>Enter your surname here (Optional)</p>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <label for="Mobile Number">Mobile Number*</label>
+            </td>
+
+            <td>
+              <input
+                type="tel"
+                id="Mobile Number"
+                name="Mobile Number"
+                placeholder="Eg:1234567890"
+                required
+              />
+              <p>Enter your 10-digit Mobile Number here</p>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <label for="email"> Email*</label>
+            </td>
+
+            <td>
+              <input
+                type="email"
+                id="email"
+                name="Email"
+                placeholder="Eg:teja@gmail.com"
+                required
+              />
+              <img class="valid" src="https://cdn-icons-png.flaticon.com/128/5290/5290058.png" alt="correct">
+              <img class="invalid" src="https://cdn-icons-png.flaticon.com/128/17385/17385429.png" alt="wrong">
+              <p>Enter your Email here must follow the special characters(@, (.))</p>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <label for="password">Password*</label>
+            </td>
+
+            <td>
+              <input type="password" id="password" name="password" required />
+              <p>You should Maintain special characters and "1"Captial letter "1"Small latter</p>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <label for="Confirm Password">Confirm Password*</label>
+            </td>
+
+            <td>
+              <input
+                type="Confirm password"
+                id="Confirm Password"
+                name="Confirm Password"
+                required
+              />
+              <p>It should be matching the above password</p>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <label for="DOB">DOB*</label>
+            </td>
+
+            <td>
+              <input type="date" name="DOB" id="DOB" required />
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <label for="Gender">Gender*</label>
+            </td>
+
+            <td>
+              <input
+                type="radio"
+                name="Gender"
+                id="Male"
+                value="Male"
+                required
+              />
+              <label for="Male">Male</label>
+              <input
+                type="radio"
+                name="Gender"
+                id="Female"
+                value="Female"
+                required
+              />
+              <label for="Female">Female</label>
+              <input
+                type="radio"
+                name="Gender"
+                id="Other's"
+                value="Other's"
+                required
+              />
+              <label for="Other's">Other's</label>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <label for="Select Country">Select Country</label>
+            </td>
+
+            <td>
+              <select name="Select Country" id="Select Country">
+                <option value="--- Select Option ---">--- Select Option ---</option>
+                <option value="India">India</option>
+                <option value="RUssia">Russia</option>
+                <option value="USA">USA</option>
+                <option value="Japan">Japan</option>
+                <option value="England">England</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <label for="Upload Picture">Upload Picture*</label>
+            </td>
+
+            <td>
+              <input style="background-color: lightgrey;" class="file"
+                type="file"
+                name="Upload Picture"
+                id="Upload Picture"
+                min="min-3mb"
+                max="max-6mb"
+                required
+              />
+              <p>upload file with min-3mb & max-6mb</p>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <input type="reset" />
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <fieldset>
+        <legend>Course Details</legend>
+        <table>
+          <label for="Select Course">Select Course</label
+          ><br />
+          <select name="Select Course" id="Select Course">
+            <option value="--- Select Option ---">--- Select Option ---</option>
+            <option value="Java Full Stack">Java Full Stack</option>
+            <option value="Python Full Stack">Python Full Stack</option>
+            <option value="Front End Technology">Front End Technology</option>
+            <option value="MYSQL">MYSQL</option>
+            <option value="Mern Stack">Mern Stack</option>
+          </select>
+          <br></br>
+
+          <label for="Delivery Mode">Delivery Mode*</label>
+          <input type="radio" name="Delivery Mode" id="Online" />
+          <label for="Online">Online</label>
+
+          <input type="radio" name="Delivery Mode" id="Online" />
+          <label for="Offline">Offline</label>
+          <br></br>
+
+          <label for="institute">Institute Name</label>
+          <input type="institute" value="TAP ACADEMY" readonly> <br></br>
+
+          <label for="Comments">Comments:</label>
+          <br />
+          <textarea name="Comments" id="Comments" rows="5" cols="40" placeholder="Drop your thought's and suggestions here..."></textarea>
+          <br />
+
+          <input type="reset" />
+          <input style="margin-left: 10px;" type="submit" />
+        </table>
+      </fieldset>
+    </form>
+  </body>
+</html>
